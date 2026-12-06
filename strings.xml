@@ -1,0 +1,12 @@
+
+<resources>
+    <string name="app_name">LocalEats</string>
+    <string name="login_title">Bienvenue sur LocalEats</string>
+    <string name="login_subtitle">Commandez vos repas préférés</string>
+    <string name="email_hint">Adresse e-mail</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="restaurants_title">Nos restaurants</string>
+    <string name="welcome_message">Bienvenue</string>
+    <string name="close_button">Fermer</string>
+</resources>
