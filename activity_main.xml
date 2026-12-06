@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LocalEats"
+            android:textColor="#E86B32"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Bonjour ! 👋"
+            android:textColor="#292929"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Qu'est-ce qui vous ferait plaisir aujourd'hui ?"
+            android:textColor="#777777"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/searchBar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:backgroundTint="#E86B32"
+            android:hint="Rechercher un restaurant..."
+            android:padding="12dp"
+            android:singleLine="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Catégories"
+            android:textColor="#292929"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="🍔  Fast-food       🍕  Pizza\n\n🍣  Sushi             🥗  Healthy"
+            android:textColor="#444444"
+            android:textSize="18sp"
+            android:lineSpacingExtra="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Restaurants populaires"
+            android:textColor="#292929"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/restaurantBurger"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="15dp"
+            android:background="#FFE5D4"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="🍔  Burger House\n      Burgers • Fast-food"
+            android:textColor="#292929"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/restaurantPizza"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="12dp"
+            android:background="#FFE5D4"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="🍕  Pizza Time\n      Pizza • Italien"
+            android:textColor="#292929"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+</ScrollView>
